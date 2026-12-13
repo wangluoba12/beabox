@@ -687,7 +687,7 @@ function chaptersOf(row, site, sourceId) {
       title: truncate(title, 128),
       currentEpisode: chapters.length + 1,
       videoUrl: "beabox-play://" + key,
-      pageUrl: site + "/vods/" + encodeURIComponent(sourceId),
+      playPage: site + "/vods/" + encodeURIComponent(sourceId),
       referer: site + "/",
     });
   });
